@@ -1,0 +1,24 @@
+# Flutter / Dart
+**/build/
+**/.dart_tool/
+**/.packages
+**/.pub-cache/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Python / Backend
+**/__pycache__/
+*.py[cod]
+*.sqlite3
+backend/contacts.db
+
+# IDEs & Editor
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# OS
+Thumbs.db
+.DS_Store
